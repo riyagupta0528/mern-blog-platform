@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk CSS Test</title>
+    <style>
+        /* Copy the CSS variables from index.css */
+        :root {
+            --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            --secondary-gradient: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            --accent-gradient: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+            --dark-gradient: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+            --neon-blue: #00d4ff;
+            --neon-pink: #ff0080;
+            --neon-green: #00ff88;
+            --neon-purple: #8b5cf6;
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+                'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+            background: #0a0a0a;
+            min-height: 100vh;
+            color: #ffffff;
+            margin: 0;
+            padding: 20px;
+        }
+
+        /* Test button */
+        .test-button {
+            background: var(--primary-gradient);
+            color: #ffffff;
+            border: 2px solid var(--neon-blue);
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 1rem;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            box-shadow: 
+                0 0 15px var(--neon-blue),
+                inset 0 0 15px rgba(0, 212, 255, 0.1);
+            margin: 20px;
+        }
+
+        .test-button:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 
+                0 0 25px var(--neon-pink),
+                0 0 35px var(--neon-pink),
+                inset 0 0 20px rgba(255, 0, 128, 0.2);
+            border-color: var(--neon-pink);
+        }
+
+        /* Test input */
+        .test-input {
+            padding: 1rem 1.5rem;
+            border: 2px solid var(--neon-blue);
+            border-radius: 8px;
+            font-size: 1rem;
+            background: rgba(0, 0, 0, 0.5);
+            color: #ffffff;
+            transition: all 0.3s ease;
+            position: relative;
+            box-shadow: 
+                0 0 10px var(--neon-blue),
+                inset 0 0 10px rgba(0, 212, 255, 0.1);
+            font-family: inherit;
+            margin: 20px;
+            display: block;
+        }
+
+        .test-input:focus {
+            outline: none;
+            border-color: var(--neon-pink);
+            box-shadow: 
+                0 0 20px var(--neon-pink),
+                0 0 30px var(--neon-pink),
+                inset 0 0 15px rgba(255, 0, 128, 0.2);
+            transform: scale(1.02);
+            background: rgba(0, 0, 0, 0.7);
+        }
+
+        /* Test heading */
+        .test-heading {
+            color: var(--neon-blue);
+            text-shadow: 
+                0 0 10px var(--neon-blue),
+                0 0 20px var(--neon-blue),
+                0 0 30px var(--neon-blue);
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 20px 0;
+        }
+
+        /* Test label */
+        .test-label {
+            color: var(--neon-green);
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-size: 0.9rem;
+            text-shadow: 
+                0 0 10px var(--neon-green),
+                0 0 20px var(--neon-green);
+            display: block;
+            margin-bottom: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="test-heading">Cyberpunk CSS Test</h1>
+    
+    <label class="test-label">Test Label</label>
+    <input type="text" class="test-input" placeholder="Test Input Field">
+    
+    <button class="test-button">Test Button</button>
+    
+    <p>If you can see neon glowing effects, the CSS is working correctly!</p>
+</body>
+</html>
+
+
+
+
+
+
+
